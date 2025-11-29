@@ -1,0 +1,32 @@
+[meta]
+version = 1
+name = "Omarchy"
+description = "Follow your Omarchy system theme."
+variant = "dark"
+inherits = "vicinae-dark"
+icon = "/home/atif/.local/share/omarchy/icon.png"
+
+[colors.core]
+background = "#232529"
+foreground = "#dcd6d6"
+secondary_background = "#282a2e"
+border = "#787c87"
+accent = "#bab292"
+
+[colors.list.item.hover]
+background = "#2d2f33"
+foreground = "#dcd6d6"
+
+[colors.list.item.selection]
+background = "#323438"
+foreground = "#dcd6d6"
+
+[colors.accents]
+blue = "#9e9eb8"
+green = "#98b398"
+magenta = "#bea7b7"
+orange = "#bab292"
+purple = "#e5dbe2"
+red = "#b18786"
+yellow = "#bcb48f"
+cyan = "#95a8b0"

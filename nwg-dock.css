@@ -1,0 +1,19 @@
+window {
+    background: #232529; /* base01 */
+    border-color: #787c87; /* base02 */
+    border: 2px solid #787c87;
+}
+
+button,
+image {
+    color: #dcd6d6; /* base07 */
+}
+
+button {
+    color: #d6d8dc; /* base05 */
+    padding: 3px;
+}
+
+button:hover {
+    background-color: rgba(120, 124, 135, 0.5); /* base02 */
+}
